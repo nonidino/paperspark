@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T01:48:42.492Z",
+ "generatedAt": "2026-11-28T15:58:27.839Z",
  "perCategory": 30,
  "sources": [
   {
@@ -1266,7 +1266,7 @@
    "emoji": "🧬",
    "blurb": "Biology preprints",
    "failed": false,
-   "total": 537,
+   "total": 533,
    "groups": [
     {
      "id": "_all",
