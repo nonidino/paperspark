@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T16:00:58.740Z",
+ "generatedAt": "2026-11-30T01:22:33.711Z",
  "perCategory": 30,
  "sources": [
   {
@@ -1159,7 +1159,7 @@
    "emoji": "🤗",
    "blurb": "Trending AI papers, curated daily",
    "failed": false,
-   "total": 463,
+   "total": 423,
    "groups": [
     {
      "id": "_all",
@@ -1254,7 +1254,7 @@
        "label": "Other AI Research",
        "emoji": "🔬",
        "code": "other",
-       "count": 18
+       "count": 16
       }
      ]
     }
