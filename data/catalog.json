@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T16:07:55.371Z",
+ "generatedAt": "2026-12-06T00:46:03.511Z",
  "perCategory": 30,
  "sources": [
   {
@@ -1266,7 +1266,7 @@
    "emoji": "🧬",
    "blurb": "Biology preprints",
    "failed": false,
-   "total": 534,
+   "total": 532,
    "groups": [
     {
      "id": "_all",
@@ -1972,11 +1972,95 @@
      "label": null,
      "categories": [
       {
+       "id": "techrxiv:agricultural-and-biological-sciences",
+       "label": "Agricultural and Biological Sciences",
+       "emoji": "🌾",
+       "code": "agricultural-and-biological-sciences",
+       "count": 1
+      },
+      {
+       "id": "techrxiv:chemistry",
+       "label": "Chemistry",
+       "emoji": "🧪",
+       "code": "chemistry",
+       "count": 1
+      },
+      {
+       "id": "techrxiv:computer-science",
+       "label": "Computer Science",
+       "emoji": "💻",
+       "code": "computer-science",
+       "count": 30
+      },
+      {
+       "id": "techrxiv:decision-sciences",
+       "label": "Decision Sciences",
+       "emoji": "🎯",
+       "code": "decision-sciences",
+       "count": 1
+      },
+      {
+       "id": "techrxiv:economics-econometrics-and-finance",
+       "label": "Economics, Econometrics and Finance",
+       "emoji": "💹",
+       "code": "economics-econometrics-and-finance",
+       "count": 1
+      },
+      {
        "id": "techrxiv:engineering",
        "label": "Engineering",
        "emoji": "⚙️",
        "code": "engineering",
        "count": 30
+      },
+      {
+       "id": "techrxiv:materials-science",
+       "label": "Materials Science",
+       "emoji": "🧱",
+       "code": "materials-science",
+       "count": 1
+      },
+      {
+       "id": "techrxiv:mathematics",
+       "label": "Mathematics",
+       "emoji": "📐",
+       "code": "mathematics",
+       "count": 1
+      },
+      {
+       "id": "techrxiv:medicine",
+       "label": "Medicine",
+       "emoji": "🩺",
+       "code": "medicine",
+       "count": 3
+      },
+      {
+       "id": "techrxiv:neuroscience",
+       "label": "Neuroscience",
+       "emoji": "🧠",
+       "code": "neuroscience",
+       "count": 1
+      },
+      {
+       "id": "techrxiv:physics-and-astronomy",
+       "label": "Physics and Astronomy",
+       "emoji": "🔭",
+       "code": "physics-and-astronomy",
+       "count": 1
+      },
+      {
+       "id": "techrxiv:psychology",
+       "label": "Psychology",
+       "emoji": "🧠",
+       "code": "psychology",
+       "count": 1
+      },
+      {
+       "id": "techrxiv:social-sciences",
+       "label": "Social Sciences",
+       "emoji": "👥",
+       "code": "social-sciences",
+       "count": 2
       }
      ]
     }
