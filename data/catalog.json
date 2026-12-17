@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T17:53:13.290Z",
+ "generatedAt": "2026-12-17T01:58:22.365Z",
  "perCategory": 30,
  "sources": [
   {
@@ -1159,7 +1159,7 @@
    "emoji": "🤗",
    "blurb": "Trending AI papers, curated daily",
    "failed": false,
-   "total": 574,
+   "total": 516,
    "groups": [
     {
      "id": "_all",
@@ -1254,7 +1254,7 @@
        "label": "Other AI Research",
        "emoji": "🔬",
        "code": "other",
-       "count": 16
+       "count": 15
       }
      ]
     }
@@ -1266,7 +1266,7 @@
    "emoji": "🧬",
    "blurb": "Biology preprints",
    "failed": false,
-   "total": 536,
+   "total": 500,
    "groups": [
     {
      "id": "_all",
@@ -1312,14 +1312,14 @@
        "label": "Cancer Biology",
        "emoji": "🎗️",
        "code": "cancer-biology",
-       "count": 30
+       "count": 29
       },
       {
        "id": "biorxiv:cell-biology",
        "label": "Cell Biology",
        "emoji": "🔬",
        "code": "cell-biology",
-       "count": 30
+       "count": 29
       },
       {
        "id": "biorxiv:clinical-trials",
@@ -1354,7 +1354,7 @@
        "label": "Evolutionary Biology",
        "emoji": "🐒",
        "code": "evolutionary-biology",
-       "count": 30
+       "count": 29
       },
       {
        "id": "biorxiv:genetics",
@@ -1389,7 +1389,7 @@
        "label": "Molecular Biology",
        "emoji": "🧬",
        "code": "molecular-biology",
-       "count": 30
+       "count": 29
       },
       {
        "id": "biorxiv:neuroscience",
@@ -1431,7 +1431,7 @@
        "label": "Plant Biology",
        "emoji": "🌱",
        "code": "plant-biology",
-       "count": 30
+       "count": 29
       },
       {
        "id": "biorxiv:scientific-communication-and-education",
@@ -1445,14 +1445,14 @@
        "label": "Synthetic Biology",
        "emoji": "🧫",
        "code": "synthetic-biology",
-       "count": 30
+       "count": 29
       },
       {
        "id": "biorxiv:systems-biology",
        "label": "Systems Biology",
        "emoji": "🕸️",
        "code": "systems-biology",
-       "count": 30
+       "count": 29
       },
       {
        "id": "biorxiv:zoology",
@@ -1471,7 +1471,7 @@
    "emoji": "🩺",
    "blurb": "Health sciences preprints",
    "failed": false,
-   "total": 1469,
+   "total": 1172,
    "groups": [
     {
      "id": "_all",
@@ -1741,7 +1741,7 @@
        "label": "Primary Care Research",
        "emoji": "🩺",
        "code": "primary-care-research",
-       "count": 29
+       "count": 30
       },
       {
        "id": "medrxiv:psychiatry-and-clinical-psychology",
