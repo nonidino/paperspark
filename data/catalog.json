@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T22:44:14.105Z",
+ "generatedAt": "2026-12-19T12:57:09.807Z",
  "perCategory": 30,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "emoji": "📄",
    "blurb": "Physics, maths, CS, economics and more",
    "failed": false,
-   "total": 3324,
+   "total": 0,
    "groups": [
     {
      "id": "cs",
@@ -1159,7 +1159,7 @@
    "emoji": "🤗",
    "blurb": "Trending AI papers, curated daily",
    "failed": false,
-   "total": 542,
+   "total": 543,
    "groups": [
     {
      "id": "_all",
@@ -1266,7 +1266,7 @@
    "emoji": "🧬",
    "blurb": "Biology preprints",
    "failed": false,
-   "total": 534,
+   "total": 526,
    "groups": [
     {
      "id": "_all",
@@ -1471,7 +1471,7 @@
    "emoji": "🩺",
    "blurb": "Health sciences preprints",
    "failed": false,
-   "total": 1470,
+   "total": 1471,
    "groups": [
     {
      "id": "_all",
@@ -1825,7 +1825,7 @@
        "label": "Urology",
        "emoji": "🩺",
        "code": "urology",
-       "count": 22
+       "count": 23
       }
      ]
     }
@@ -1844,11 +1844,116 @@
      "label": null,
      "categories": [
       {
-       "id": "nber:general",
-       "label": "General",
+       "id": "nber:accounting-marketing-and-personnel",
+       "label": "Accounting, Marketing, and Personnel",
        "emoji": "🏦",
-       "code": "general",
-       "count": 30
+       "code": "accounting-marketing-and-personnel",
+       "count": 1
+      },
+      {
+       "id": "nber:agriculture",
+       "label": "Agriculture",
+       "emoji": "🏦",
+       "code": "agriculture",
+       "count": 1
+      },
+      {
+       "id": "nber:development-and-growth",
+       "label": "Development and Growth",
+       "emoji": "📈",
+       "code": "development-and-growth",
+       "count": 8
+      },
+      {
+       "id": "nber:econometrics",
+       "label": "Econometrics",
+       "emoji": "📊",
+       "code": "econometrics",
+       "count": 5
+      },
+      {
+       "id": "nber:environmental-and-resource-economics",
+       "label": "Environmental and Resource Economics",
+       "emoji": "🌱",
+       "code": "environmental-and-resource-economics",
+       "count": 2
+      },
+      {
+       "id": "nber:financial-economics",
+       "label": "Financial Economics",
+       "emoji": "🏦",
+       "code": "financial-economics",
+       "count": 7
+      },
+      {
+       "id": "nber:growth-and-productivity",
+       "label": "Growth and Productivity",
+       "emoji": "🏦",
+       "code": "growth-and-productivity",
+       "count": 1
+      },
+      {
+       "id": "nber:health-education-and-welfare",
+       "label": "Health, Education, and Welfare",
+       "emoji": "🏥",
+       "code": "health-education-and-welfare",
+       "count": 10
+      },
+      {
+       "id": "nber:history",
+       "label": "History",
+       "emoji": "📜",
+       "code": "history",
+       "count": 1
+      },
+      {
+       "id": "nber:industrial-organization",
+       "label": "Industrial Organization",
+       "emoji": "🏭",
+       "code": "industrial-organization",
+       "count": 3
+      },
+      {
+       "id": "nber:international-economics",
+       "label": "International Economics",
+       "emoji": "🌍",
+       "code": "international-economics",
+       "count": 2
+      },
+      {
+       "id": "nber:labor-economics",
+       "label": "Labor Economics",
+       "emoji": "👷",
+       "code": "labor-economics",
+       "count": 18
+      },
+      {
+       "id": "nber:macroeconomics",
+       "label": "Macroeconomics",
+       "emoji": "📉",
+       "code": "macroeconomics",
+       "count": 7
+      },
+      {
+       "id": "nber:microeconomics",
+       "label": "Microeconomics",
+       "emoji": "🧮",
+       "code": "microeconomics",
+       "count": 9
+      },
+      {
+       "id": "nber:other",
+       "label": "Other",
+       "emoji": "🏦",
+       "code": "other",
+       "count": 3
+      },
+      {
+       "id": "nber:regional-and-urban-economics",
+       "label": "Regional and Urban Economics",
+       "emoji": "🏙️",
+       "code": "regional-and-urban-economics",
+       "count": 3
       }
      ]
     }
