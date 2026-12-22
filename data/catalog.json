@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T14:47:52.764Z",
+ "generatedAt": "2026-12-22T23:41:28.334Z",
  "perCategory": 30,
  "sources": [
   {
@@ -1159,7 +1159,7 @@
    "emoji": "🤗",
    "blurb": "Trending AI papers, curated daily",
    "failed": false,
-   "total": 491,
+   "total": 501,
    "groups": [
     {
      "id": "_all",
