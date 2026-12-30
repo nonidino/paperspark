@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T15:37:22.899Z",
+ "generatedAt": "2026-12-30T00:21:23.736Z",
  "perCategory": 30,
  "sources": [
   {
@@ -1159,7 +1159,7 @@
    "emoji": "🤗",
    "blurb": "Trending AI papers, curated daily",
    "failed": false,
-   "total": 421,
+   "total": 389,
    "groups": [
     {
      "id": "_all",
@@ -1254,7 +1254,7 @@
        "label": "Other AI Research",
        "emoji": "🔬",
        "code": "other",
-       "count": 12
+       "count": 10
       }
      ]
     }
@@ -1266,7 +1266,7 @@
    "emoji": "🧬",
    "blurb": "Biology preprints",
    "failed": false,
-   "total": 532,
+   "total": 534,
    "groups": [
     {
      "id": "_all",
@@ -1396,7 +1396,7 @@
        "label": "Neuroscience",
        "emoji": "🧠",
        "code": "neuroscience",
-       "count": 29
+       "count": 30
       },
       {
        "id": "biorxiv:paleontology",
