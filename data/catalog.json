@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T15:35:43.762Z",
+ "generatedAt": "2027-01-02T00:28:57.045Z",
  "perCategory": 30,
  "sources": [
   {
@@ -1159,7 +1159,7 @@
    "emoji": "🤗",
    "blurb": "Trending AI papers, curated daily",
    "failed": false,
-   "total": 393,
+   "total": 400,
    "groups": [
     {
      "id": "_all",
@@ -1266,7 +1266,7 @@
    "emoji": "🧬",
    "blurb": "Biology preprints",
    "failed": false,
-   "total": 535,
+   "total": 534,
    "groups": [
     {
      "id": "_all",
